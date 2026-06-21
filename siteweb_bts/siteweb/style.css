@@ -1,0 +1,2 @@
+/* Root-level stylesheet — imports from app/style.css */
+@import url('./app/style.css');
